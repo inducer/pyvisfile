@@ -36,7 +36,7 @@ from pytools import obj_array
 
 
 if TYPE_CHECKING:
-    from collections.abc import ByteString, Sequence  # ruff:ignore[byte-string-usage]
+    from collections.abc import ByteString, Sequence  # ruff:ignore[deprecated-byte-string-type]
 
     import optype as op
     import optype.numpy as onp

@@ -89,14 +89,14 @@ extend-ignore = [
     "no-explicit-stacklevel",
     "no-space-after-block-comment",
     "non-empty-init-module",
-    "pytest-parameter-with-default-argument",
+    "pytest-parameter-with-default-value",
     "tab-after-comma",
     "type-check-without-type-error",
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"test/test_*.py" = ["exec-builtin"]
-"doc/conf.py" = ["exec-builtin", "call-datetime-today"]
+"test/test_*.py" = ["exec"]
+"doc/conf.py" = ["exec", "call-datetime-today"]
 
 [tool.ruff.lint.flake8-quotes]
 docstring-quotes = "double"
