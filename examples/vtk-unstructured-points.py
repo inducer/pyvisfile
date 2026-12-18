@@ -37,5 +37,5 @@ compressor = None
 if file_name.exists():
     raise FileExistsError(f"Output file '{file_name}' already exists")
 
-with open(file_name, "w") as outf:
+with open(file_name, "w", encoding="utf-8") as outf:
     AppendedDataXMLGenerator(compressor)(grid).write(outf)
