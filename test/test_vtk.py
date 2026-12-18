@@ -49,7 +49,7 @@ def test_vtk_unstructured_points(n: int) -> None:
     if file_name.exists():
         raise FileExistsError(f"Output file '{file_name}' already exists")
 
-    with open(file_name, "w") as outf:
+    with open(file_name, "w", encoding="utf-8") as outf:
         AppendedDataXMLGenerator(compressor)(grid).write(outf)
 
 
@@ -87,7 +87,7 @@ def test_vtk_parallel() -> None:
     if file_name.exists():
         raise FileExistsError(f"Output file '{file_name}' already exists")
 
-    with open(file_name, "w") as outf:
+    with open(file_name, "w", encoding="utf-8") as outf:
         ParallelXMLGenerator(pathnames)(grid).write(outf)
 
     import filecmp
